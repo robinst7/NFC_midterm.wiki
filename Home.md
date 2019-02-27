@@ -12,3 +12,5 @@ The first thing you will need to do is solder some leads onto the NFC shield so 
 By default, this NFC shield is drop in compatible with the Arduino Uno. It will use the Digital pin 2. 
 
 In order to program the shield to read and write to an NFC tag you will need to install two libraries. The first is available [here](https://github.com/don/NDEF), and the second is available [here](https://github.com/Seeed-Studio/PN532). 
+
+Using the code available in this GitHub's repository you are currently able to read the contents of an NFC tag as well as write to a tag. To read, simply upload the program called reading-NFC, open your serial port and touch the NFC shield to the tag. To write, you must edit the line(s) of code that sets the message to whatever you want it to be. Currently there is one line for a URL and one for a text message. 
